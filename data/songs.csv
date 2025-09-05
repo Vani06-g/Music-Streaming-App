@@ -1,0 +1,6 @@
+song_id,title,artist,genre,mood,popularity,danceability,energy
+101,Blinding Lights,The Weeknd,Pop,Energetic,95,0.80,0.90
+102,Someone Like You,Adele,Pop,Sad,90,0.30,0.40
+103,Levitating,Dua Lipa,Pop,Happy,88,0.75,0.85
+104,Peaches,Justin Bieber,R&B,Chill,85,0.70,0.60
+105,Shape of You,Ed Sheeran,Pop,Happy,92,0.78,0.80
